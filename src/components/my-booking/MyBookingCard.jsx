@@ -1,4 +1,4 @@
-import MyBookingCardHeader from "./MyBookingcardHeader"
+import MyBookingCardHeader from "./MyBookingCardHeader"
 import MyBookingCardBody from "./MyBookingCardBody"
 import MyBookingCardFooter from "./MyBookingCardFooter"
 import noBookingImage from "../../assets/image/no-booking.png"
